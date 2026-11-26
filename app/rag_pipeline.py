@@ -16,19 +16,15 @@ from vector_store import search_vector_store
 # Load environment variables
 load_dotenv()
 
-# Get API key from local environment or Streamlit Cloud secrets
-api_key = os.getenv("GEMINI_API_KEY")
-
-if not api_key:
-    try:
-        api_key = st.secrets["GEMINI_API_KEY"]
-    except (KeyError, FileNotFoundError):
-        api_key = None
+try:
+    api_key = st.secrets["GEMINI_API_KEY"]
+except (KeyError, FileNotFoundError):
+    api_key = os.getenv("GEMINI_API_KEY")
 
 if not api_key:
     raise ValueError("GEMINI_API_KEY is missing")
 
-client = genai.Client(api_key=api_key)
+client = genai.Client(api_key=api_key.strip())
 
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
