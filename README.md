@@ -42,23 +42,26 @@ DocuQuery is an AI-powered application built using Python and Streamlit. It allo
 ```text
 DocuQuery/
 │
-├── app.py
-├── rag_pipeline.py
-├── pdf_processor.py
-├── text_chunker.py
-├── embeddings.py
-├── vector_store.py
+├── app/
+│   ├── app.py
+│   ├── rag_pipeline.py
+│   ├── embeddings.py
+│   ├── pdf_processor.py
+│   ├── text_chunker.py
+│   └── vector_store.py
 │
-├── test_pdf.py
-├── test_chunker.py
-├── test_embeddings.py
-├── test_vector_store.py
-├── test_rag_pipeline.py
-├── test_gemini.py
+├── tests/
+│   ├── test_chunker.py
+│   ├── test_embeddings.py
+│   ├── test_gemini.py
+│   ├── test_pdf.py
+│   ├── test_rag_pipeline.py
+│   └── test_vector_store.py
 │
-├── .env
+├── requirements.txt
+├── README.md
 ├── .gitignore
-└── README.md
+└── .env
 ```
 
 ## Installation and Setup
