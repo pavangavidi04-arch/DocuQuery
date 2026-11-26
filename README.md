@@ -3,6 +3,13 @@
 
 DocuQuery is an AI-powered application built using Python and Streamlit. It allows users to interact with PDF documents, receive career guidance based on their resumes, and ask general questions using Google's Gemini AI.
 
+# DocuQuery
+
+🚀 **Live Demo:** https://docuquery-i4nudfljclex8vsy92sj9a.streamlit.app/
+
+An AI-powered document question-answering application built using
+Python, Streamlit, Gemini API, Sentence Transformers, and FAISS.
+
 ## Features
 
 ### 1. PDF Document Q&A
